@@ -1,0 +1,9 @@
+gspread
+google-auth
+python-dotenv
+pipecat-ai
+pipecat-ai[webrtc,runner]
+requests
+pydub
+azure-cognitiveservices-speech
+onnxruntime
